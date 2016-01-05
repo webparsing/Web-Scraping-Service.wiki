@@ -17,7 +17,7 @@ Physical extraction: This technique involves two different mechanisms for web sc
 
 **Hire a website scrapper**
 
-Hiring a suitable website scraper that offers website data extraction services for all your business requirements is an ideal way amongst all other techniques. It provides you filtered and reliable data according to your need for analysis. Some of the major advantages of using website scrapping services may include:
+Hiring a suitable website scraper that offers website [Data Extraction Service](http://www.web-parsing.com/Web-Scraping-Services.php) for all your business requirements is an ideal way amongst all other techniques. It provides you filtered and reliable data according to your need for analysis. Some of the major advantages of using website scrapping services may include:
 
 * Automation of data.
 * It can retrieve web pages of both static as well as dynamic websites. 

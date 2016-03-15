@@ -2,7 +2,7 @@
 
 For businesses, web data extraction plays a vital role in retrieving information from unstructured data or semi-structured one. This service acts as an information retriever. It includes scraping or extraction of particular type of information sourced from different web pages. It delivers information to specific client on the basis of his needs and requirements. Web [Data Extraction Service](http://www.web-parsing.com/Web-Scraping-Services.php) is available with leading online companies. 
 
-**Unending information source **
+**Unending information source**
 
 If you are looking for a reliable web data extraction company, it will provide you with unending source of information available on web world. For people of every walk of life, it offers useful data for them. In case you are confused on how to extract data using the web, a trusted data extraction company will help you out with all your needs. It retrieves data from any source accessible on internet. 
  

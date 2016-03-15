@@ -24,7 +24,7 @@ It is hard to find a suitable and right data extraction company that can come up
 
 They assume it as their core responsibility to deliver as per your needs and requirements. They also give proper guidance and share relevant information with their customers. It helps to encourage their team members to handle harsh situations creating an ambience filled with fun and creativity. In order to meet their company objectives, they offer services with clarity, transparency, righteousness and far-sightedness. 
 
-**Advantages of data extraction service for your business **
+**Advantages of data extraction service for your business**
 
 As a business owner, you need to focus on several things at the same time. By means of data extraction company, you: 
 
@@ -35,6 +35,6 @@ As a business owner, you need to focus on several things at the same time. By me
 
 Hence, it is high time to contact a reputed company today and avail numerous benefits using the quality web data extraction service it ensures. 
 
-**Summary **
+**Summary**
 
 It is imperative to hire a leading and prominent [Data Extraction Company](http://www.web-parsing.com) to promote your business bringing it to new success levels. It helps to enhance your web presence and generate quality leads. 

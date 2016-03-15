@@ -10,13 +10,13 @@ If you are looking for a reliable web data extraction company, it will provide y
 
 Some of the best utilities of web data extraction service are:
 
-a. Extraction of price list of specific product/s from internet.
-b. Extracting user’s information available on net. 
-c. Retrieving industry’s data using the web world. 
-d. Extraction of orders data from your own website account. 
-e. It filters content matching specific keywords. 
-f. It helps in content enrichment adding content from other websites
-g. Pre-processes content in the format you require. 
+* a. Extraction of price list of specific product/s from internet.
+* b. Extracting user’s information available on net. 
+* c. Retrieving industry’s data using the web world. 
+* d. Extraction of orders data from your own website account. 
+* e. It filters content matching specific keywords. 
+* f. It helps in content enrichment adding content from other websites
+* g. Pre-processes content in the format you require. 
 
 **Choosing a right data extraction company**
 
@@ -28,10 +28,10 @@ They assume it as their core responsibility to deliver as per your needs and req
 
 As a business owner, you need to focus on several things at the same time. By means of data extraction company, you: 
 
-a. Get URLs, email addresses, names, fax numbers and other similar details which are helpful for promotion of your business’s web page. 
-b. Receive quality leads and upgraded information. 
-c. Harvest the received information in a better way within a short span of time and less efforts. 
-d. Customized web data extraction services in accordance with your business needs and specific aims. 
+* a. Get URLs, email addresses, names, fax numbers and other similar details which are helpful for promotion of your business’s web page. 
+* b. Receive quality leads and upgraded information. 
+* c. Harvest the received information in a better way within a short span of time and less efforts. 
+* d. Customized web data extraction services in accordance with your business needs and specific aims. 
 
 Hence, it is high time to contact a reputed company today and avail numerous benefits using the quality web data extraction service it ensures. 
 

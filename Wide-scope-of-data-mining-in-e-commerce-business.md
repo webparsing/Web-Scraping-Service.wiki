@@ -16,7 +16,7 @@ The E-commerce contains all information regarding commercial transactions taking
 
 This is an easy data mining process in E-commerce sites or other business, implemented on any device. 
 
-Description: The first requirement of data mining describes the complex structure of the database. In addition, it also provides explanation of the operations.
+**Description:** The first requirement of data mining describes the complex structure of the database. In addition, it also provides explanation of the operations.
 
 **Classification:**  It determines the attribute of the object based on the class. It is the classification model of analyzing the relationship between the attributes and classes in the set.
 

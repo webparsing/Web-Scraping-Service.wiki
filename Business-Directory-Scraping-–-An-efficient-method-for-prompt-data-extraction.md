@@ -15,7 +15,7 @@ The data extracted is genuine, fast, reliable and offers one stop solution for t
  
 **Effective bulk data collection from directory databases**
 
-The professional Business Directory scraping service providers offer unique business solutions to their clients and customers. You can expect them to hold expertise in web search, directory scrapping, data collection, data processing services and email database collection. Since databases are storehouse of crucial business information, their demand among myriad business executive and data experts is widespread. These individuals and organizations require scrapping data from business directory websites to carry out their business processes sine it is an efficient and fast process to produces user-friendly data.
+The professional [Business Directory Scraping](http://www.web-parsing.com) service providers offer unique business solutions to their clients and customers. You can expect them to hold expertise in web search, directory scrapping, data collection, data processing services and email database collection. Since databases are storehouse of crucial business information, their demand among myriad business executive and data experts is widespread. These individuals and organizations require scrapping data from business directory websites to carry out their business processes sine it is an efficient and fast process to produces user-friendly data.
 
 **Business Directory websites: Need of the hour**
 
